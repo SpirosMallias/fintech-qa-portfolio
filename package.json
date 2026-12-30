@@ -1,0 +1,26 @@
+{
+  "name": "fintech-qa-portfolio",
+  "version": "1.0.0",
+  "description": "Playwright (JavaScript) QA automation portfolio for a ParaBank-style online banking app: UI, API and unit tests.",
+  "private": true,
+  "scripts": {
+    "start:bank": "node app/server.js",
+    "test": "playwright test",
+    "test:unit": "playwright test --project=unit",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui",
+    "test:headed": "playwright test --project=ui --headed",
+    "report": "playwright show-report reports/html",
+    "lint": "node --check app/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
